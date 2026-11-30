@@ -41,7 +41,7 @@
 
 /* Brand in the sidebar. */
 .gg-brand { display: inline-flex; align-items: center; gap: 0.6rem; }
-.gg-brand-logo { height: 2.75rem; width: auto; filter: drop-shadow(0 0 10px rgba(255, 45, 170, 0.35)); }
+.gg-brand-logo { height: 3.25rem; width: auto; filter: drop-shadow(0 0 10px rgba(255, 45, 170, 0.35)); }
 .gg-brand-tag {
   font: 800 0.68rem/1 "Manrope", sans-serif;
   letter-spacing: 0.18em;
@@ -153,7 +153,7 @@
   box-shadow: var(--gg-glow-pink), 0 30px 60px rgba(0, 0, 0, 0.5) !important;
 }
 .fi-simple-layout .gg-brand { flex-direction: column; gap: 0.8rem; }
-.fi-simple-layout .gg-brand-logo { height: 5.5rem; }
+.fi-simple-layout .gg-brand-logo { height: 7rem; }
 .fi-simple-header-heading { font-size: 1.9rem !important; }
 
 /* Dashboard extras. */
