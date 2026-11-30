@@ -40,7 +40,7 @@ class AdminPanelProvider extends PanelProvider
             // The site's look: near-black navy with Easy Peasy pink and cyan, the logo and the site's own fonts
             // (served from public/css/filament/gimme, nothing third-party). Extra styling in public/css/filament/gimme/admin.css.
             ->brandLogo(fn () => view('filament.brand'))
-            ->brandLogoHeight('2.75rem')
+            ->brandLogoHeight('3.25rem')
             ->favicon(asset('css/filament/gimme/favicon.png'))
             ->defaultAvatarProvider(InitialsAvatar::class)
             ->darkMode(true, true)
