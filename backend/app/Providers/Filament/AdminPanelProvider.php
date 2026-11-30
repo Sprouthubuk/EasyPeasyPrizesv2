@@ -41,7 +41,7 @@ class AdminPanelProvider extends PanelProvider
             // (served from public/css/filament/gimme, nothing third-party). Extra styling in public/css/filament/gimme/admin.css.
             ->brandLogo(fn () => view('filament.brand'))
             ->brandLogoHeight('3.25rem')
-            ->favicon(asset('css/filament/gimme/favicon.png'))
+            ->favicon(asset('css/filament/gimme/favicon.png').'?v='.@filemtime(public_path('css/filament/gimme/favicon.png')))
             ->defaultAvatarProvider(InitialsAvatar::class)
             ->darkMode(true, true)
             ->font('Manrope', url: asset('css/filament/gimme/fonts.css'), provider: LocalFontProvider::class)
